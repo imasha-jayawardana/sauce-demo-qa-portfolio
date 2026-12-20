@@ -52,7 +52,7 @@ I started with exploratory testing to learn the site and understand how a typica
 
 | Area | Test cases | Passed | Failed | Bugs logged |
 |---|---|---|---|---|
-| Search | 0 | 0 | 0 | 0 |
+| Search | 14 | 13 | 1 | 1 |
 | Cart | 0 | 0 | 0 | 0 |
 | Login / Registration | 0 | 0 | 0 | 0 |
 | **Total** | 0 | 0 | 0 | 0 |
