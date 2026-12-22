@@ -11,4 +11,4 @@ Written test cases for each feature area of the Sauce Demo store.
 
 ## Cart
 
-Coming soon.
+16 test cases run. 15 passed and 1 failed. 1 medium-severity issue logged ([#2](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/issues/2)) and 1 observation (cart total updates only after Update, Checkout, or refresh).
