@@ -59,9 +59,8 @@ I started with exploratory testing to learn the site and understand how a typica
 
 ## Highlighted bugs
 
-1. [Searching symbols-only input returns all products instead of a "no results" message
- (#1)](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/issues/1)
-2. [Bug title, link to issue or report]
+1. [Searching symbols-only input returns all products instead of a "no results" message (#1)](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/issues/1)
+2. [Cart does not open on first click of header cart button after adding a product (#2)](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/issues/2)
 
 ## Running the automated tests
 
