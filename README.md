@@ -85,10 +85,7 @@ npx playwright test
 
 ## What I'd do with more time
 
-- [Expand automation coverage]
-- [Add API testing with Postman]
-- [Add visual regression testing]
-- [Test with real assistive technology]
+More automated tests (cart), cross-browser checks, accessibility audits, API testing.
 
 ## Contact
 
