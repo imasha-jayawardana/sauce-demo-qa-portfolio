@@ -1,5 +1,7 @@
 # Sauce Demo QA Portfolio
 
+![Playwright Tests](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/actions/workflows/tests.yml/badge.svg)
+
 QA testing of the [Sauce Demo](https://sauce-demo.myshopify.com/) Shopify store, a public demo e-commerce site. This repo shows how I plan, execute, and report on testing, from manual test cases to automated checks.
 
 > This is a third-party demo site. All testing is light and non-intrusive: no load testing, no security scanning, and no real payment details.
@@ -27,7 +29,7 @@ I'm a second-year Information Technology undergraduate with a strong interest in
 
 ## Test approach
 
-I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart. Based on that, I chose search and cart as the core flows to cover first, since customers rely on them most, and wrote 30 test cases across both, including edge cases such as empty input, special characters, and unusual quantities. I logged defects as GitHub Issues with reproduction steps, screenshots, and a severity rating, and revised my own test cases when I found that my expectations were wrong. I left out registration and login to avoid creating accounts on a third-party demo site. Next, I plan to add cross-browser and accessibility checks and automate the most stable flows with Playwright in GitHub Actions.
+I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart. Based on that, I chose search and cart as the core flows to cover first, since customers rely on them most, and wrote 30 test cases across both, including edge cases such as empty input, special characters, and unusual quantities. I logged defects as GitHub Issues with reproduction steps, screenshots, and a severity rating, and revised my own test cases when I found that my expectations were wrong. I left out registration and login to avoid creating accounts on a third-party demo site. I automated stable search checks with Playwright, running in GitHub Actions on every push. Next, I plan to expand automation to the cart and add cross-browser and accessibility checks.
 
 ## What's in this repo
 
@@ -55,6 +57,17 @@ I started with exploratory testing to learn the site and understand how a typica
 | Search | 14 | 13 | 1 | 1 |
 | Cart | 16 | 15 | 1 | 1 |
 | **Total** | 0 | 0 | 0 | 0 |
+
+## Automated tests
+
+Playwright tests run in GitHub Actions on every push (Chromium). Test IDs match the manual cases in the Google Sheet.
+
+| Test ID | What it checks |
+|---|---|
+| SRCH-02 | Searching "jacket" returns both jackets |
+| SRCH-04 | A search with no match shows a "no results" message |
+
+Source: [`automation/`](automation/). These tests run against a live third-party site, so a failure can mean the site changed or was down, not only that something is broken.
 
 ## Highlighted bugs
 
