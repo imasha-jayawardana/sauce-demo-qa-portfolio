@@ -14,13 +14,13 @@ I'm a second-year Information Technology undergraduate with a strong interest in
 - Search
 - Product catalog and product pages
 - Shopping cart
-- Account registration and login
 - Navigation and links
 - Wish list and "refer a friend" widgets
 - Cross-browser and responsive layout
 - Basic accessibility
 
 **Out of scope**
+- Account registration and login (avoided creating accounts on a third-party demo site)
 - Real payment processing
 - Performance and load testing
 - Security testing
