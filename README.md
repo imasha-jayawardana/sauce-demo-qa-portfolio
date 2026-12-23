@@ -27,7 +27,7 @@ I'm a second-year Information Technology undergraduate with a strong interest in
 
 ## Test approach
 
-I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart and account pages. Based on that, I identified the core user flows (search, cart, registration and login) and wrote test cases for each, covering both expected behavior and edge cases such as empty inputs, invalid data, and unusual quantities. I prioritized testing by risk, giving the most attention to features customers rely on most and to third-party widgets like the wish list, which are more likely to contain defects. I logged each defect as a GitHub Issue with clear reproduction steps, then automated the most stable and repeatable flows using Playwright and ran them through GitHub Actions. Finally, I checked layout across browsers and screen sizes and ran basic accessibility audits.
+I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart. Based on that, I chose search and cart as the core flows to cover first, since customers rely on them most, and wrote 30 test cases across both, including edge cases such as empty input, special characters, and unusual quantities. I logged defects as GitHub Issues with reproduction steps, screenshots, and a severity rating, and revised my own test cases when I found that my expectations were wrong. I left out registration and login to avoid creating accounts on a third-party demo site. Next, I plan to add cross-browser and accessibility checks and automate the most stable flows with Playwright in GitHub Actions.
 
 ## What's in this repo
 
