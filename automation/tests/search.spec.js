@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-// Repeats the manual steps recorded with Codegen
+
 async function search(page, term) {
   await page.goto('https://sauce-demo.myshopify.com/');
   await page.getByRole('banner').getByRole('link', { name: 'Search' }).click();
