@@ -31,7 +31,7 @@ I'm a second-year Information Technology undergraduate with a strong interest in
 
 ## Test approach
 
-I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart. Based on that, I chose search and cart as the core flows to cover first, since customers rely on them most, and wrote 30 test cases across both, including edge cases such as empty input, special characters, and unusual quantities. I logged defects as GitHub Issues with reproduction steps, screenshots, and a severity rating, and revised my own test cases when I found that my expectations were wrong. I left out registration and login to avoid creating accounts on a third-party demo site. I automated stable search checks with Playwright, running in GitHub Actions on every push. Next, I plan to expand automation to the cart and add cross-browser and accessibility checks.
+I started with exploratory testing to learn the site and understand how a typical customer moves through it, from browsing the catalog to the cart. Based on that, I chose search and cart as the core flows to cover first, since customers rely on them most, and wrote 30 test cases across both, including edge cases such as empty input, special characters, and unusual quantities. I logged defects as GitHub Issues with reproduction steps, screenshots, and a severity rating, and revised my own test cases when I found that my expectations were wrong. I left out registration and login to avoid creating accounts on a third-party demo site. I automated stable search and cart checks with Playwright, running in GitHub Actions on every push, and ran Lighthouse accessibility audits on the cart page. Next, I plan to add cross-browser and responsive checks.
 
 ## What's in this repo
 
@@ -50,7 +50,7 @@ I started with exploratory testing to learn the site and understand how a typica
 - **CI:** GitHub Actions
 - **Bug tracking:** GitHub Issues
 - **Accessibility:** Lighthouse, axe DevTools
-- **Browsers tested:** Chrome, Edge
+- **Browsers tested:** Chrome (manual and Lighthouse), Chromium (Playwright)
 
 ## Results summary
 
