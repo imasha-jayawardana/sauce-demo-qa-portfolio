@@ -33,21 +33,25 @@ Automated tools detect only a subset of accessibility problems, so these results
 ![Lighthouse score 75, empty cart](../screenshots/A11Y-cart-empty-score.png.png)
 
 **Form label and link names**
-![Quantity field without a label and social links without names](../screenshots/A11Y-cart-labels-and-link-names.png.png)
+![Quantity field without a label and social links without names](../screenshots/A11Y-cart-labels-and-link-names.png)
 
 **Social icon links in the page code**
+
 ![Social icon links in the Elements panel](../screenshots/A11Y-cart-social-icon-links.png.png)
 
 **Colour contrast**
-![Low contrast on breadcrumb, UPDATE button and footer text](../screenshots/A11Y-cart-contrast.png.png)
+![Low contrast on breadcrumb, UPDATE button and footer text](../screenshots/A11Y-cart-contrast.png)
 
 **Zoom restriction**
+
 ![Viewport meta tag restricts zoom](../screenshots/A11Y-cart-zoom-restricted.png.png)
 
 **Touch targets**
+
 ![Touch targets too small](../screenshots/A11Y-cart-touch-targets.png.png)
 
 **Landmark and contrast**
+
 ![No main landmark](../screenshots/A11Y-cart-landmark-and-contrast.png.png)
 
 ## Limitations
