@@ -75,6 +75,10 @@ Cart tests open `/cart` directly instead of using the header cart button, which 
 
 Source: [`automation/`](automation/). These tests run against a live third-party site, so a failure can mean the site changed or was down, not only that something is broken.
 
+## Accessibility
+
+Lighthouse audits on the cart page (empty and with an item) found six recurring issues, including an unlabeled quantity field, low colour contrast, restricted zoom, and small touch targets. Scores were 75 and 68. See [`accessibility/findings.md`](accessibility/findings.md).
+
 ## Highlighted bugs
 
 1. [Searching symbols-only input returns all products instead of a "no results" message (#1)](https://github.com/imasha-jayawardana/sauce-demo-qa-portfolio/issues/1)
