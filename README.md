@@ -68,6 +68,10 @@ Playwright tests run in GitHub Actions on every push (Chromium). Test IDs match 
 |---|---|
 | SRCH-02 | Searching "jacket" returns both jackets |
 | SRCH-04 | A search with no match shows a "no results" message |
+| CART-01 | Adding a product shows it in the cart (name and price) |
+| CART-11 | Item is still in the cart after a page refresh |
+
+Cart tests open `/cart` directly instead of using the header cart button, which is unreliable (see issue #2). Locators filter for visible elements because the cart page contains hidden mobile copies of some text.
 
 Source: [`automation/`](automation/). These tests run against a live third-party site, so a failure can mean the site changed or was down, not only that something is broken.
 
