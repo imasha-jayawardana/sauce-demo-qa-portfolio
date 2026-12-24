@@ -1,2 +1,5 @@
 # Accessibility
-Lighthouse and axe results with notes.
+
+Lighthouse accessibility audits of the Sauce Demo store.
+
+See [findings.md](findings.md) for scores, findings, and screenshots.
