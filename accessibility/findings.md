@@ -20,9 +20,9 @@ Automated tools detect only a subset of accessibility problems, so these results
 | 4 | Insufficient colour contrast | Breadcrumb link "Cart" | Text is hard to read | Medium |
 | [5+] | [add from the other pages] | | | |
 
-![Zoom restricted](../screenshots/A11Y-cart-zoom-restricted.png)
-![Touch targets](../screenshots/A11Y-cart-touch-targets.png)
-![Landmark and contrast](../screenshots/A11Y-cart-landmark-and-contrast.png)
+![Zoom restricted](../screenshots/A11Y-cart-zoom-restricted.png.png)
+![Touch targets](../screenshots/A11Y-cart-touch-targets.png.png)
+![Landmark and contrast](../screenshots/A11Y-cart-landmark-and-contrast.png.png)
 
 ## Not covered
 Lighthouse lists items that need manual checking (for example keyboard navigation and focus order). I haven't tested those yet.
