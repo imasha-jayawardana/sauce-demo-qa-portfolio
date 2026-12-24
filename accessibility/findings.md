@@ -1,31 +1,57 @@
 # Accessibility Findings
 
-Tested with Lighthouse 13.6.0 (desktop emulation) in Chrome 159, 24 Dec 2026.
-Automated tools detect only a subset of accessibility problems, so these results are not a full audit.
+Tested with Lighthouse 13.6.0 (desktop emulation) in Chrome 159, 24 Dec 2026, in an Incognito window.
 
-| Page | Score |
+Automated tools detect only a subset of accessibility problems, so these results are not a full audit. Severity ratings are my own judgment.
+
+## Scores
+
+| Page | Lighthouse accessibility score |
 |---|---|
-| Home | [score] |
-| Product (Grey jacket) | [score] |
 | Cart (empty) | 75 |
 | Cart (with item) | 68 |
+| Home | Not yet run |
+| Product (Grey jacket) | 70 |
 
 ## Findings
 
-| # | Finding | Example | Impact | Severity |
+| # | Finding | Example elements | Impact | Severity |
 |---|---|---|---|---|
-| 1 | Zoom restricted in the viewport meta tag | `<meta name="viewport">` | Low-vision users can't pinch-zoom on mobile | Medium |
-| 2 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone | Low |
-| 3 | No main landmark | Page structure | Screen reader users can't jump to main content | Low |
-| 4 | Insufficient colour contrast | Breadcrumb link "Cart" | Text is hard to read | Medium |
-| [5+] | [add from the other pages] | | | |
+| 1 | Form field has no label | Quantity input in the cart | A screen reader cannot say what the field is for | Medium |
+| 2 | Links have no discernible name | Social icon links (e.g. Facebook) | Announced only as "link", so users can't tell where they go | Low |
+| 3 | Insufficient colour contrast | Breadcrumb "Cart", UPDATE button, footer legal text | Hard to read for low-vision users | Medium |
+| 4 | Zoom is restricted | Viewport `<meta>` tag | Users cannot pinch-zoom on mobile | Medium |
+| 5 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone | Low |
+| 6 | No main landmark | Page structure | Screen reader users cannot jump to the main content | Low |
 
-![Zoom restricted](../screenshots/A11Y-cart-zoom-restricted.png.png)
-![Touch targets](../screenshots/A11Y-cart-touch-targets.png.png)
-![Landmark and contrast](../screenshots/A11Y-cart-landmark-and-contrast.png.png)
+## Evidence
 
-## Not covered
-Lighthouse lists items that need manual checking (for example keyboard navigation and focus order). I haven't tested those yet.
+**Score, cart with item**
+![Lighthouse score 68, cart with item](../screenshots/A11Y-cart-item-score.png)
 
-## Note
-This is a third-party demo theme, so these are observations, not fixes I can make.
+**Score, empty cart**
+![Lighthouse score 75, empty cart](../screenshots/A11Y-cart-empty-score.png)
+
+**Form label and link names**
+![Quantity field without a label and social links without names](../screenshots/A11Y-cart-labels-and-link-names.png)
+
+**Social icon links in the page code**
+![Social icon links in the Elements panel](../screenshots/A11Y-cart-social-icon-links.png)
+
+**Colour contrast**
+![Low contrast on breadcrumb, UPDATE button and footer text](../screenshots/A11Y-cart-contrast.png)
+
+**Zoom restriction**
+![Viewport meta tag restricts zoom](../screenshots/A11Y-cart-zoom-restricted.png)
+
+**Touch targets**
+![Touch targets too small](../screenshots/A11Y-cart-touch-targets.png)
+
+**Landmark and contrast**
+![No main landmark](../screenshots/A11Y-cart-landmark-and-contrast.png)
+
+## Limitations
+
+- Lighthouse showed a warning that stored data (IndexedDB) might affect the run, even in Incognito, so scores are approximate.
+- Lighthouse lists items that need manual checking (for example keyboard navigation and focus order). I have not tested those.
+- This is a third-party demo theme, so these are observations, not fixes I can make.
