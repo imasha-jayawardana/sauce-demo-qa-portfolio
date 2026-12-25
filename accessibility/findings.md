@@ -62,6 +62,10 @@ Automated tools detect only a subset of accessibility problems, so these results
 
 ![Select element without an associated label](../screenshots/A11Y-product-select-label.png)
 
+## What passes
+
+On the product page, Lighthouse reported that images have `alt` attributes, the page has a `<title>`, the `<html>` element has a valid `lang` attribute, and input buttons have discernible text.
+
 ## Limitations
 
 - Lighthouse showed a warning that stored data (IndexedDB) might affect the run, even in Incognito, so scores are approximate.
