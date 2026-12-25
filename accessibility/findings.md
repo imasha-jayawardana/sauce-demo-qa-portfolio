@@ -20,9 +20,10 @@ Automated tools detect only a subset of accessibility problems, so these results
 | 1 | Form field has no label | Quantity input in the cart | A screen reader cannot say what the field is for | Medium |
 | 2 | Links have no discernible name | Social icon links (e.g. Facebook) | Announced only as "link", so users can't tell where they go | Low |
 | 3 | Insufficient colour contrast | Breadcrumb "Cart", UPDATE button, footer legal text | Hard to read for low-vision users | Medium |
-| 4 | Zoom is restricted | Viewport `<meta>` tag | Users cannot pinch-zoom on mobile | Medium |
-| 5 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone | Low |
-| 6 | No main landmark | Page structure | Screen reader users cannot jump to the main content | Low |
+| 4 | Zoom is restricted | Viewport `<meta>` tag | Users cannot pinch-zoom on mobile (seen on cart and product pages) | Medium |
+| 5 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone (seen on cart and product pages) | Low |
+| 6 | No main landmark | Page structure | Screen reader users cannot jump to the main content (seen on cart and product pages) | Low |
+| 7 | Dropdown has no label | Product option selector on the product page | A screen reader can't say what the dropdown is for | Low |
 
 ## Evidence
 
@@ -53,6 +54,13 @@ Automated tools detect only a subset of accessibility problems, so these results
 **Landmark and contrast**
 
 ![No main landmark](../screenshots/A11Y-cart-landmark-and-contrast.png.png)
+
+**Score, product page**
+![Lighthouse score 70, product page](../screenshots/A11Y-product-score.png)
+
+**Dropdown without a label (product page)**
+
+![Select element without an associated label](../screenshots/A11Y-product-select-label.png)
 
 ## Limitations
 
