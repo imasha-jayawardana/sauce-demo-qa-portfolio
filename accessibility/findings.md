@@ -10,7 +10,7 @@ Automated tools detect only a subset of accessibility problems, so these results
 |---|---|
 | Cart (empty) | 75 |
 | Cart (with item) | 68 |
-| Home | Not yet run |
+| Home | 75 |
 | Product (Grey jacket) | 70 |
 
 ## Findings
@@ -19,11 +19,15 @@ Automated tools detect only a subset of accessibility problems, so these results
 |---|---|---|---|---|
 | 1 | Form field has no label | Quantity input in the cart | A screen reader cannot say what the field is for | Medium |
 | 2 | Links have no discernible name | Social icon links (e.g. Facebook) | Announced only as "link", so users can't tell where they go | Low |
-| 3 | Insufficient colour contrast | Breadcrumb "Cart", UPDATE button, footer legal text | Hard to read for low-vision users | Medium |
-| 4 | Zoom is restricted | Viewport `<meta>` tag | Users cannot pinch-zoom on mobile (seen on cart and product pages) | Medium |
-| 5 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone (seen on cart and product pages) | Low |
-| 6 | No main landmark | Page structure | Screen reader users cannot jump to the main content (seen on cart and product pages) | Low |
+| 3 | Insufficient colour contrast | Breadcrumb "Cart", UPDATE button, footer legal text | Hard to read for low-vision users (footer text on home and cart pages) | Medium |
+| 4 | Zoom is restricted | Viewport `<meta>` tag | Users cannot pinch-zoom on mobile (seen on home, product, and cart pages) | Medium |
+| 5 | Touch targets too small or too close | Search icon, search field, footer links | Hard to tap accurately on a phone (seen on all three pages) | Low |
+| 6 | No main landmark | Page structure | Screen reader users cannot jump to the main content (seen on all three pages) | Low |
 | 7 | Dropdown has no label | Product option selector on the product page | A screen reader can't say what the dropdown is for | Low |
+
+## Summary
+
+Four issues (zoom restriction, small touch targets, missing main landmark, and low contrast in the footer) appear across the pages tested, which suggests they come from the shared site theme and not from individual pages. The labelling issues are page-specific: the quantity field on the cart and the option dropdown on the product page.
 
 ## Evidence
 
@@ -62,6 +66,9 @@ Automated tools detect only a subset of accessibility problems, so these results
 
 ![Select element without an associated label](../screenshots/A11Y-product-select-label.png)
 
+**Score, home page**
+![Lighthouse score 75, home page](../screenshots/A11Y-home-score.png)
+
 ## What passes
 
 On the product page, Lighthouse reported that images have `alt` attributes, the page has a `<title>`, the `<html>` element has a valid `lang` attribute, and input buttons have discernible text.
@@ -71,3 +78,4 @@ On the product page, Lighthouse reported that images have `alt` attributes, the 
 - Lighthouse showed a warning that stored data (IndexedDB) might affect the run, even in Incognito, so scores are approximate.
 - Lighthouse lists items that need manual checking (for example keyboard navigation and focus order). I have not tested those.
 - This is a third-party demo theme, so these are observations, not fixes I can make.
+- - The home and product page runs had one item in the cart, while the first cart run was empty, so the scores are not perfectly like-for-like.
